@@ -11,7 +11,7 @@ export default function EmptyInvoice() {
 
             <p className="text-[#888eb0] text-[12px] mt-6 max-w-55 leading-4">
                 Create an invoice by clicking the </p>
-            <p className="text-[#888eb0] text-[12px] mt-2 max-w-55 leading-4"> <span className="font-bold"> New Invoice</span> button and get stated
+            <p className="text-[#888eb0] text-[12px] mt-2 max-w-55 leading-4"> <span className="font-bold"> New Invoice</span> button and get started
             </p>
         </div>
     );

@@ -30,7 +30,7 @@ const Filter = ({ activeFilters, setActiveFilters }: FilterProps) => {
 
 
             {isOpen && (
-                <div className="absolute top-12 left-1/2 -translate-x-1/2 w-48 bg-white shadow-[0_10px_20px_rgba(72,84,159,0.25)] rounded-lg p-6 flex flex-col gap-4 z-50 bg:white dark:bg-[#373b53] dark:text-white">
+                <div className="absolute top-12 left-1/2 -translate-x-1/2 w-48 bg-white dark:bg-[#252945] shadow-[0_10px_20px_rgba(72,84,159,0.25)] rounded-lg p-6 flex flex-col gap-4 z-50 transition-colors">
                     {statuses.map((status) => (
                         <label
                             key={status}
@@ -39,24 +39,23 @@ const Filter = ({ activeFilters, setActiveFilters }: FilterProps) => {
                             <div className="relative flex items-center justify-center">
                                 <input
                                     type="checkbox"
-                                    className="peer appearance-none w-4 h-4 bg-[#dfe3fa] rounded-sm cursor-pointer hover:border-[#7c5dfa] border border-transparent checked:bg-[#7c5dfa] transition-all"
+                                    className="peer appearance-none w-4 h-4 bg-[#dfe3fa] dark:bg-[#1e2139] rounded-sm cursor-pointer border border-transparent group-hover:border-[#7c5dfa] checked:bg-[#7c5dfa] transition-all"
                                     checked={activeFilters.includes(status)}
                                     onChange={() => handleToggle(status)}
                                 />
 
-                                <img
-                                    src="/assets/icon-check.svg"
-                                    alt=""
-                                    className="absolute pointer-events-none hidden peer-checked:block w-2.5"
-                                />
+                                <svg className="absolute pointer-events-none hidden peer-checked:block w-2.5 h-2.5" viewBox="0 0 10 8" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M1.5 4.5L3.83333 6.83333L8.5 1.5" stroke="white" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                                </svg>
                             </div>
-                            <span className="capitalize font-bold text-[#0c0e16] text-[15px] tracking-[-0.25px]">
+                            <span className="capitalize font-bold text-[#0c0e16] dark:text-white text-[15px] tracking-[-0.25px] group-hover:text-[#7c5dfa] transition-colors">
                                 {status}
                             </span>
                         </label>
                     ))}
                 </div>
             )}
+
         </div>
     );
 };

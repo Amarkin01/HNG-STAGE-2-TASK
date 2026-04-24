@@ -19,17 +19,18 @@ export default function DeleteModal({ invoiceId, onClose, onDelete }: Props) {
                 <div className="flex justify-end gap-2">
                     <button
                         onClick={onClose}
-                        className="bg-[#f9fafe] text-[#7e88c3] px-6 py-4 rounded-full font-bold hover:bg-[#dfe3fa] transition-colors cursor-pointer"
+                        className="bg-[#f9fafe] dark:bg-[#252945] text-[#7e88c3] dark:text-[#dfe3fa] px-6 py-4 rounded-full font-bold hover:bg-[#dfe3fa] transition-colors cursor-pointer active:scale-95"
                     >
                         Cancel
                     </button>
                     <button
                         onClick={onDelete}
-                        className="bg-[#ec5757] text-white px-6 py-4 rounded-full font-bold hover:bg-[#ff9797] transition-colors cursor-pointer"
+                        className="bg-[#ec5757] text-white px-6 py-4 rounded-full font-bold hover:bg-[#ff9797] transition-colors cursor-pointer active:scale-95"
                     >
                         Delete
                     </button>
                 </div>
+
             </div>
         </div>
     );

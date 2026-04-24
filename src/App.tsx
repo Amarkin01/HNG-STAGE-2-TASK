@@ -44,9 +44,10 @@ function App() {
     };
 
     return (
-        <div className="lg:flex bg-[#f8f8fb] dark:bg-[#141625] lg:flex lg:flex-row lg:min-h-screen transition-colors duration-300">
+        <div className="flex flex-col lg:flex-row bg-[#f8f8fb] dark:bg-[#141625] min-h-screen transition-colors duration-300">
             <SideBar theme={theme} onToggleTheme={toggleTheme} />
-            <main className="flex-1 ml-25.75">
+            <main className="flex-1 pt-[72px] md:pt-[80px] lg:pt-0 lg:pl-[103px]">
+
                 <Routes>
                     <Route
                         path="/"
